@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-    return "Hello from Vibhor ACR Task DemoVBgi for  v33.0!"
+    return "Hello from Vibhor ACR Task version  v33.0!"
 
 
 if __name__ == "__main__":
